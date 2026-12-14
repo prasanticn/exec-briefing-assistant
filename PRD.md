@@ -3,7 +3,7 @@
 *Prasanti C. N. · v1.0*
 
 ## 1. Problem
-Executives get 6+ dashboards a week but still can't quickly answer "why did this number move?" Getting an answer means pinging an analyst, which takes 1-3 days. At Intuit I saw this firsthand while consolidating dashboards for VP/SVP planning reviews.
+Executives get 6+ dashboards a week but still can't quickly answer "why did this number move?" Getting an answer means pinging an analyst, which takes 1-3 days. I saw this firsthand while consolidating dashboards for VP/SVP planning reviews.
 
 ## 2. Target user
 **Primary:** VP / SVP of a business unit preparing for a weekly business review or board meeting.
